@@ -27,9 +27,9 @@ Feel free to explore my repositories, and let's connect! 😊✨
 ## Recent Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [MCPサーバーを自作してGoogle ADKエージェントに繋いでみた](https://qiita.com/evesquare/items/7a5fef475289ba56173e)
+- [AIエージェント構築支援でよくある要件と、最初に潰すべき落とし穴5つ](https://qiita.com/evesquare/items/0dc1ae34ecd21c1c887f)
 - [AIエージェントの「テスト」どうしてる？ADKの評価機能（eval）を回してみた](https://qiita.com/evesquare/items/3dd02ee0fc8eabe388ae)
 - [Google ADKを触ってみたら、Python1ファイルでAIエージェントが動いた](https://qiita.com/evesquare/items/c8035421d201719a58e8)
-- [Gemini EnterpriseとGemini Enterprise Agent Platform、結局どう使い分ける？](https://qiita.com/evesquare/items/99093567358476a28f6a)
-- [ヘルシープログラマで振り返るエンジニアの健康習慣](https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf)
 - [Orca・cmux・Supersetを使い比べた並列エージェントツールの感想](https://zenn.dev/evesquare2/articles/20260731-orca-cmux-superset)
 <!-- BLOG-POST-LIST:END -->
